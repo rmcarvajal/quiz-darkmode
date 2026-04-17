@@ -2,12 +2,12 @@ import "./App.css";
 import { Routes, Route } from "react-router-dom";
 import { Home } from "./pages/home";
 import { About } from "./pages/about";
-import { AppContext } from "./context/AppContext";
+import { AppProvider } from "./context/AppContext";
 
 function App() {
   return (
     <>
-    <AppContext>
+    <AppProvider>
       
       <Routes>
         <Route path="/" element={<Home/>} />
@@ -15,7 +15,7 @@ function App() {
         
       </Routes>
 
-    </AppContext>
+    </AppProvider>
 
     </>
   );
